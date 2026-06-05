@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JUTTPizza House</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+        }
+
+        /* Header */
+
+        header{
+            background:#d62828;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        /* Hero Section */
+
+        .hero{
+            background:url("https://images.unsplash.com/photo-1513104890138-7c749659a591");
+            background-size:cover;
+            background-position:center;
+            height:400px;
+            color:white;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+        }
+
+        .hero h2{
+            font-size:45px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin:10px;
+        }
+
+        .btn{
+            background:orange;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:8px;
+        }
+
+        .btn:hover{
+            background:red;
+        }
+
+        /* Menu */
+
+        .menu{
+            padding:40px;
+            text-align:center;
+        }
+
+        .menu h2{
+            margin-bottom:20px;
+        }
+
+        .container{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:250px;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 0 10px gray;
+        }
+
+        .card img{
+            width:100%;
+            height:180px;
+        }
+
+        .card h3{
+            margin:10px;
+        }
+
+        .card p{
+            margin-bottom:10px;
+        }
+
+        /* About */
+
+        .about{
+            background:#f4f4f4;
+            padding:40px;
+            text-align:center;
+        }
+
+        /* Contact */
+
+        .contact{
+            padding:40px;
+            text-align:center;
+        }
+
+        /* Footer */
+
+        footer{
+            background:black;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>JUTT Pizza House</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h2>Fresh & Delicious Pizza</h2>
+
+    <p>Best Pizza in pasrur</p>
+
+    <a href="#" class="btn">Order Now</a>
+
+</section>
+
+<section class="menu">
+
+    <h2>Our Pizza Menu</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+            <h3>Chicken Tikka Pizza</h3>
+            <p>Rs.1200</p>
+        </div>
+
+        <div class="card">
+            <img src="file:///C:/Users/p/OneDrive/Desktop/sory/p1">
+            <h3>BBQ Pizza</h3>
+            <p>Rs.1400</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+            <h3>Pepperoni Pizza</h3>
+            <p>Rs.1500</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        Pizza House provides fresh and delicious pizzas
+        made with quality ingredients and fast delivery service.
+    </p>
+
+</section>
+
+<section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Phone: +92 300 1234567</p>
+
+    <p>Email: pizzahouse@gmail.com</p>
+
+    <p>Address: Lahore, Pakistan</p>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Pizza House. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
